@@ -78,6 +78,11 @@ main {
 .post-preview-content {
   font-size: 0.95rem;
   color: var(--text-secondary);
+  overflow: hidden;
+}
+.post-preview-content img {
+  max-width: 100%;
+  height: auto;
 }
 .post-preview-content p { margin-bottom: 0.5rem; }
 
