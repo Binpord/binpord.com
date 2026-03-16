@@ -1,0 +1,34 @@
+baseURL = 'https://binpord.com/'
+languageCode = 'en-us'
+title = 'binpord'
+
+[params]
+  author = 'Vadim Shiianov'
+  description = "Vadim Shiianov's personal blog — thoughts on machine learning, data science, and more."
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.goldmark.extensions]
+    [markup.goldmark.extensions.passthrough]
+      enable = true
+      [markup.goldmark.extensions.passthrough.delimiters]
+        block = [['$$', '$$']]
+        inline = [['$', '$']]
+
+[pagination]
+  pagerSize = 20
+
+[menus]
+  [[menus.main]]
+    name = 'Blog'
+    url = '/posts/'
+    weight = 1
+  [[menus.main]]
+    name = 'About'
+    url = '/about/'
+    weight = 2
+
+[outputs]
+  home = ['HTML', 'RSS']

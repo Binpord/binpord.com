@@ -1,0 +1,7 @@
+{{ define "main" }}
+<div class="post-list">
+  {{ range (where .Site.RegularPages "Section" "posts").ByDate.Reverse }}
+    {{ partial "post-preview.html" . }}
+  {{ end }}
+</div>
+{{ end }}
