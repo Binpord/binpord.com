@@ -1,6 +1,6 @@
 baseURL = 'https://binpord.com/'
 languageCode = 'en-us'
-title = 'binpord'
+title = "Vadim Shiianov's blog"
 
 [params]
   author = 'Vadim Shiianov'
@@ -23,7 +23,7 @@ title = 'binpord'
 [menus]
   [[menus.main]]
     name = 'Blog'
-    url = '/posts/'
+    url = '/'
     weight = 1
   [[menus.main]]
     name = 'About'
